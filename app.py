@@ -23,11 +23,7 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-@st.cache_resource
-def initialize_database():
     init_db()
-
-initialize_database()
 
 GREEN = "#174B36"
 EMERALD = "#24A36A"
