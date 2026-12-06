@@ -1,4 +1,6 @@
-# SMART WASTE — Intelligent Waste Management System
+# Smart Waste Routing
+
+🚀 **Live Website:** [Click here to access Smart Waste Routing](https://smart-waste-routing-tfp88e5dkbfnqvscoeofoa.streamlit.app/)
 
 SMART WASTE is a modern Streamlit dashboard for monitoring waste bins, planning collection routes,
 managing vehicles and alerts, reviewing analytics, and exporting operational reports. It preserves the
