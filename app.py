@@ -23,7 +23,7 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-    init_db()
+init_db()
 
 GREEN = "#174B36"
 EMERALD = "#24A36A"
