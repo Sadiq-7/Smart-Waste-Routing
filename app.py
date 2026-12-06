@@ -260,7 +260,7 @@ elif page == "Smart City Map":
         if matches_search and matches_filter:
             filtered.append(b)
 
-    m = folium.Map(location=(12.9296, 77.6225), zoom_start=14, tiles="CartoDB positron")
+    m = folium.Map(location=(12.9296, 77.6225), zoom_start=14, tiles="OpenStreetMap")
     for b in filtered:
         status, css_status = bin_fill_status(b.fill_percentage)
         color = {"Critical":"#D64545","High":"#EF9D32","Medium":"#E2BE32","Low":"#36A269"}[status]
@@ -371,7 +371,7 @@ elif page == "Route Optimization":
                                color_discrete_map={"Traditional":"#9AA9A2","Optimized":"#24A36A"},
                                text_auto=".1f"), use_container_width=True)
 
-        m = folium.Map(location=(12.9296,77.6225), zoom_start=14, tiles="CartoDB positron")
+        m = folium.Map(location=(12.9296,77.6225), zoom_start=14, tiles="OpenStreetMap")
         opt_route,_ = nearest_neighbour_route((12.9296,77.6225), optimized_data)
         coords=[(12.9296,77.6225)]+[(b["latitude"],b["longitude"]) for b in opt_route]+[(12.9296,77.6225)]
         folium.PolyLine(coords,color="#24A36A",weight=5,tooltip="Optimized route").add_to(m)
