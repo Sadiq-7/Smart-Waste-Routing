@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated output maps and reports
+*.html
+*.docx
+
+# osmnx API response cache
+cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+smart_waste.db
+__pycache__/
+*.pyc
+.idea/
